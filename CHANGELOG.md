@@ -14,21 +14,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Immovable & Mutual Displacement
   - Edge Contact sliding
   - Live touching contact HUD indicator
-- `Docs`: Added [`VexSound`](./API/VexSound.md) & [`VexTilemap`](./API/VexTilemap.md) API References.
-- `VexText`: Add multi-line support text rendering:
+- `Docs`: Added [`VexSound`](./docs/API/VexSound.md) & [`VexTilemap`](./docs/API/VexTilemap.md) API References.
+- `VexText`: Add multi-line support text rendering.
 
 ### Changed
 
-- `Source` **[BREAKING]**: Organize subdirectories:
-  - Move `VexCamera` & `VexGroup` => `source/objects/world/`.
-  - Move `VexEmitter` => `source/utils/effects/`.
-  - Move `VexText` => `source/objects/`.
-  - Move `VexSound` => `source/utils/sound/`.
-  - Move `VexTilemap` => `source/objects/`.
+- `Source` **[INTERNAL]**: Organize subdirectories:
+  - Moved `VexCamera` & `VexGroup` => `source/objects/world/`.
+  - Moved `VexTilemap` => `source/objects/`.
+  - Moved `VexText` => `source/objects/`.
+  - Moved `VexEmitter` => `source/utils/effects/`.
+  - Moved `VexSound` => `source/utils/sound/`.
   - Update `index.js` exports & internal import paths.
 - `Docs/API`: Updated the following API references & Guide examples:
   - Update [`VexAtlas`](./docs/API/VexAtlas.md) docs to reflect [`VexAnimationController`](./docs/API/VexAnimationController.md) integration.
-  - Add missing [#Appearance](./docs/API/VexSprite.md/#appearance) table in [`VexSprite`](./docs/API/VexSprite.md).
+  - Add missing "[Appearance](./docs/API/VexSprite.md#appearance)" table in [`VexSprite`](./docs/API/VexSprite.md).
   - Correct `VexEmitter.fadeParticle` duration and emit return value docs.
   - Fix syntax errors and typos in [Sprite-Atlases](./docs/GUIDES/sprite-atlases.md) & [Timers](./docs/GUIDES/timers.md) guides.
 - `VexAnimationController`: Reimplemented `addByFrames` for regular spritesheets.
@@ -37,12 +37,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Camera-Scrolling / Camera-Zooming
   - CSS Scaled Canvases
 - `VexState`: Enforce substate replacement & teardown behavior:
-  - Cancel all active tween's on destroyed states & group members.
+  - Cancel all active tweens on destroyed states & group members.
   - Clear `VexTimerManager` timers on state destruction.
   - `openSubState` now cleanly closes existing substates before replacing them.
 
 ### Fixed
 
+- `Demo(s)`: Remove duplicate `camera.update(dt)` calls from test scenes.
 - `Demo/Text`: Fix `makeGraphic()` argument order & `holdTimer` integration:
   - Pass `width`, `height`, & `color` properly for the block sprite.
   - Properly initialize `holdTimer` & `holdInterval`.
@@ -52,15 +53,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `VexAtlas` / `VexGlobal`: Evict failed image & atlas request from their caches so later attempts can retry.
 - `VexEmitter`: Pass fade tween options using the supported signatures:
   - Guard `fadeParticle` against calls when no particle has been emitted.
-  - Remove the `this.particleLifesSpan` argument so options (`ease` & `onComplete`) are received by `VexTween.tween`.
-- `VexGame`: Prevented repeated `start()` calls from scheduling multiple games loops.
+  - Remove the `particleLifesSpan` argument so options (`ease` & `onComplete`) are received by `VexTween.tween`.
+- `VexGame`: Prevented repeated `start()` calls from scheduling multiple game loops.
 - `VexGame`: Reject non-positive framerates.
 - `VexTimer`: Handle zero / negative durations safely.
 - `VexTween`: Handle zero-durations safely + Guard active lists during updates.
 
 ### Removed
 
-- `Demo(s)`: Remove duplicate `camera.update(dt)` calls from test scenes.
 - `VexGroup`: Remove debug logging from query methods.
 
 ---
@@ -92,7 +92,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `screenCenter()` centers an object on the X/Y axis.
   - `containsPoint(x, y)` checks whether a point, or an object with `x` and `y`, is inside an object.
 - `VexAtlas`: New class for loading sprite atlases from Sparrow `.xml` and TexturePacker `.json` files, cached by path.
-- `VexTimer`: New class that can delay and repeating timers with loops, countdown getters, pausing, and a static `wait()`.
+- `VexTimer`: New class for delays and repeating timers with loops, countdown getters, pausing, and a static `wait()`.
 - `VexTimerManager`: New class that manages and updates active timers.
   - `VexTimer.globalManager` is updated by `VexGame` every frame.
 - `VexGlobal`: `mouse._overlaps(target)` helper for mouse hit checks.
