@@ -5,6 +5,37 @@ All notable changes to Vex.js are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.3] - [2026-11-30]
+
+### Added
+
+- `CI`: Add Node.js 24 to the GitHub Actions workflow.
+- `CI`: Configure Dependabot to check NPM dependencies weekly.
+
+### Changed
+
+- `Demo(s)`: Move runnable demos from `test/` to `examples/`.
+- `Deps-Dev`: Update the following development dependencies:
+  - `serve`: bump from `v14.2.6` to `v14.2.8`. ([`175f53c`](https://github.com/AnimatingLegend/vex.js/commit/175f53c7f42d4361abf7c5e5310ea3450784b1d6)) - by @Dependabot in [#7](https://github.com/AnimatingLegend/vex.js/pull/7)
+  - `eslint`: bump from `v10.11.0` to `v10.16.0`. ([`f0e101a`](https://github.com/AnimatingLegend/vex.js/commit/f0e101a15a42cdd439ae80ebd40035c872518407)) - by @Dependabot in [#8](https://github.com/AnimatingLegend/vex.js/pull/8)
+  - `globals`: bump from `v17.12.0` to `v17.14.0`. ([`895dcde`](https://github.com/AnimatingLegend/vex.js/commit/895dcdeff9fccd0ee425c0fcb5c828abbce9b21b)) - by @Dependabot in [#9](https://github.com/AnimatingLegend/vex.js/pull/9)
+  - `prettier`: bump from `v3.9.9` to `v3.10.1`. ([`1a59f1b`](https://github.com/AnimatingLegend/vex.js/commit/1a59f1b1b506c0e7e680765506192a2dd1e3c44b)) - by @Dependabot in [#10](https://github.com/AnimatingLegend/vex.js/pull/10)
+  - `vitest`: bump from `v5.0.2` to `v5.1.2`. ([`c0e00f7`](https://github.com/AnimatingLegend/vex.js/commit/c0e00f739b6ec98efd1836f68076186de1183482)) - by @Dependabot
+    in [#11](https://github.com/AnimatingLegend/vex.js/pull/11)
+
+### Fixed
+
+- `Docs`: Fix grammatical errors and correct API links.
+- `VexAnimationController`: Call `addByFrame()` from `addByPrefix()` and `addByIndices()` instead of the nonexistent `add()` method.
+
+## Full Commit History [`1.1.2` - `1.1.3`](https://github.com/AnimatingLegend/VexJS/compare/v1.1.2...v1.1.3)
+
+## New Contributors for v1.1.3
+
+@Dependabot made their first contribution in [#10](https://github.com/AnimatingLegend/vex.js/pull/10)
+
+---
+
 ## [1.1.2] - [2026-11-24]
 
 ### Added
