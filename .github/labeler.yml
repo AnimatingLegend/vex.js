@@ -20,3 +20,11 @@
       - any-glob-to-any-file:
           - github/*
           - "**/*.yml"
+
+# Add Dependencies tag to PR's changing package.json or package-lock.json files
+# NOTE: This is a label for dependabot PR's.
+"pr: dependencies":
+  - changed-files:
+      - any-glob-to-any-file:
+          - package.json
+          - package-lock.json
