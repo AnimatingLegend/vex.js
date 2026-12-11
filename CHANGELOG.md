@@ -5,7 +5,38 @@ All notable changes to Vex.js are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.4] - [2026-12-11]
+
+**EXTREME** Security Update
+
+### Added
+
+- `CI`: Create `pr: dependencies` label for @dependabot PR's.
+
+### Changed
+
+- `Deps-Dev`: Update the following development dependencies:
+  - `globals`: Bump from `v17.14.0` to `v17.15.0`. ([`edb6a9b`](https://github.com/AnimatingLegend/vex.js/commit/edb6a9b02970344562b63a00e9219b20b86ef3e5)) - by @dependabot in [#13](https://github.com/AnimatingLegend/vex.js/pull/13)
+  - `prettier`: Bump from `v3.10.1` to `v3.10.2`. ([`3365d92`](https://github.com/AnimatingLegend/vex.js/commit/3365d92b6accdf0c05050b6c25dc9b2a4c019ff7)) - by @dependabot in [#12](https://github.com/AnimatingLegend/vex.js/pull/12)
+
+### Fixed
+
+- `Security/Dev-Deps`: Bump `cross-spawn` from `v7.0.6` to `v7.1.2`. ([`efe030d`](https://github.com/AnimatingLegend/vex.js/commit/efe030d4624b84e76373e9fd0c7ac175e5762aa7)) - by @dependabot in [#14](https://github.com/AnimatingLegend/vex.js/pull/14)
+  - `Windows`: Fix command & argument injection vulnerabilities when spawning batch files & parsing commands.
+- `Security/Dev-Deps`: Bump `compression` to `v1.8.2`.
+  - Fix a potential DoS caused by a memory leak when a response closes prematurely.
+- `Security/Dev-Deps`: Bump `minimatch` to `v11.0.9`.
+  - Fix a potential DoS caused by globparts amplification.
+
+- `Docs`: Update package import name & demo directory paths
+  - Update the "[Quick Start](./README.md#-quick-start)" example to import from "`@animatinglegend/vex.js`".
+  - Update demo scene paths in the "[Interactive Demos](./README.md#-interactive-demos)" table from `test/` to `examples/`.
+
+---
+
 ## [1.1.3] - [2026-11-30]
+
+_Minor_ Security Update
 
 ### Added
 
@@ -28,9 +59,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `Docs`: Fix grammatical errors and correct API links.
 - `VexAnimationController`: Call `addByFrame()` from `addByPrefix()` and `addByIndices()` instead of the nonexistent `add()` method.
 
-## Full Commit History [`1.1.2` - `1.1.3`](https://github.com/AnimatingLegend/VexJS/compare/v1.1.2...v1.1.3)
-
-## New Contributors for v1.1.3
+## New Contributors for 1.1.3
 
 @Dependabot made their first contribution in [#10](https://github.com/AnimatingLegend/vex.js/pull/10)
 
