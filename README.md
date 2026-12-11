@@ -44,7 +44,12 @@ Or import directly in modern browsers via native ES Modules:
 ## 🚀 Quick Start
 
 ```javascript
-import { VexGame, VexState, VexSprite, VexGlobal } from "vex.js";
+import {
+  VexGame,
+  VexState,
+  VexSprite,
+  VexGlobal,
+} from "@animatinglegend/vex.js";
 
 class PlayState extends VexState {
   create() {
@@ -58,7 +63,10 @@ class PlayState extends VexState {
     this.add(this.player);
 
     // Follow the player with smooth camera lerping
-    VexGlobal.camera.follow(this.player, { mode: "lerp", lerp: 0.1 });
+    VexGlobal.camera.follow(this.player, {
+      mode: "lerp",
+      lerp: 0.1,
+    });
   }
 
   update(dt) {
@@ -111,13 +119,13 @@ npm install
 npm run dev
 ```
 
-| Demo Scene       | Location         | Highlights                                              |
-| :--------------- | :--------------- | :------------------------------------------------------ |
-| **Platformer**   | `test/gameplay/` | Movement, jumping, collision, landing dust particles    |
-| **Tweens**       | `test/tweens/`   | Interactive easing comparisons (`sine`, `bounce`, etc.) |
-| **Text & Mouse** | `test/text/`     | HUD text builder, mouse bounds queries, click effects   |
-| **Tilemap**      | `test/tilemap/`  | CSV map loading, camera culling, world boundaries       |
-| **Sound**        | `test/sound/`    | Audio playback, looping music tracks, volume fades      |
+| Demo Scene       | Location             | Highlights                                              |
+| :--------------- | :------------------- | :------------------------------------------------------ |
+| **Platformer**   | `examples/gameplay/` | Movement, jumping, collision, landing dust particles    |
+| **Tweens**       | `examples/tweens/`   | Interactive easing comparisons (`sine`, `bounce`, etc.) |
+| **Text & Mouse** | `examples/text/`     | HUD text builder, mouse bounds queries, click effects   |
+| **Tilemap**      | `examples/tilemap/`  | CSV map loading, camera culling, world boundaries       |
+| **Sound**        | `examples/sound/`    | Audio playback, looping music tracks, volume fades      |
 
 ## 🤝 Contributing
 
