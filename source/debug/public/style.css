@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: "#ffffff";
+  color: "#222222";
+  margin: 0;
+  padding: 40px 60px;
+}
+
+header h1,
+footer h2 {
+  font-size: 30px;
+  font-weight: 500;
+  margin: 0 0 28px 0;
+}
+
+h1 .vex-version {
+  font-size: 25px;
+  font-weight: 450;
+  margin: 0 0 28px 0;
+}
+
+.file-grid {
+  display: grid;
+  list-style: none;
+  grid-template-columns: repeat(4, minmax(180px, 1fr));
+  gap: 16px 24px;
+  padding: 0;
+  margin: 0;
+}
+
+.file-item a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #333333;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  transition: 0.3s ease-out;
+}
+
+.file-item a:hover {
+  background: #f3f3f3;
+  color: #000000;
+  transition: 0.3s ease-in;
+}
+
+.file-item img {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
