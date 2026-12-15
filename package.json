@@ -42,8 +42,8 @@
     "vexjs"
   ],
   "scripts": {
-    "dev": "serve .",
-    "start": "serve .",
+    "dev": "serve . --config ./source/debug/serve.json",
+    "start": "serve . --config ./source/debug/serve.json",
     "fmt": "prettier --write .",
     "fmt:check": "prettier --check .",
     "lint": "eslint .",
