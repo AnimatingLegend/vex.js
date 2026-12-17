@@ -14,6 +14,7 @@ export default class VexGame {
     width = 640,
     height = 480,
     canvas = null,
+    isDesktop = false,
     container = null,
     initialState,
     framerate = 60,
@@ -29,6 +30,11 @@ export default class VexGame {
       if (parent) parent.appendChild(this.canvas);
     }
     this.ctx = this.canvas.getContext("2d");
+
+    const detectDesktop =
+      typeof navigator !== "undefined" && /electron/i.test(navigator.userAgent);
+    this.isDesktop = isDesktop || detectDesktop;
+    VexGlobal.isDesktop = this.isDesktop;
 
     VexGlobal.width = width;
     VexGlobal.height = height;
