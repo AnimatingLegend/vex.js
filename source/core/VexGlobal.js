@@ -13,6 +13,8 @@ const VexGlobal = {
   state: null,
   elapsed: 0,
 
+  isDesktop: false,
+
   keys: {
     _down: new Set(),
     _justPressed: new Set(),

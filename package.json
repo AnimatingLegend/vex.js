@@ -42,8 +42,12 @@
     "vexjs"
   ],
   "scripts": {
-    "dev": "serve . --config ./source/debug/serve.json",
-    "start": "serve . --config ./source/debug/serve.json",
+    "dev": "vite --open ./source/debug/public/",
+    "dev:desktop": "electron ./source/debug/public/javascripts/electron.js",
+    "start": "vite --open ./source/debug/public/",
+    "start:desktop": "electron ./source/debug/public/javascripts/electron.js",
+    "build": "vite build ./source/debug/public/ --outDir ../../../dist",
+    "preview": "vite build ./source/debug/public --outDir ../../../dist",
     "fmt": "prettier --write .",
     "fmt:check": "prettier --check .",
     "lint": "eslint .",
@@ -51,10 +55,11 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "electron": "^45.8.1",
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "prettier": "^3.10.2",
-    "serve": "^14.2.8",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   }
 }

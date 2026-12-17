@@ -17,38 +17,38 @@ export const ENTRIES = [
     name: "examples/collision (Visual Test)",
     type: "folder",
     class: "web-icon",
-    href: "../../../examples/collision/",
+    href: "../../../examples/collision/index.html",
   },
   {
     name: "examples/gameplay",
     type: "folder",
     class: "web-icon",
-    href: "../../../examples/gameplay/",
+    href: "../../../examples/gameplay/index.html",
   },
   {
     name: "examples/jump! (Written by F4LDR)",
     type: "folder",
-    href: "../../../examples/jump/",
+    href: "../../../examples/jump/index.html",
   },
   {
     name: "examples/sound (Visual Test)",
     type: "folder",
-    href: "../../../examples/sound/",
+    href: "../../../examples/sound/index.html",
   },
   {
     name: "examples/text_and_particles (Box Clicker)",
     type: "folder",
-    href: "../../../examples/text/",
+    href: "../../../examples/text/index.html",
   },
   {
     name: "examples/tilemap_rendering (WIP)",
     type: "folder",
-    href: "../../../examples/tilemap/",
+    href: "../../../examples/tilemap/index.html",
   },
   {
     name: "examples/tweens (Visual Test)",
     type: "folder",
-    href: "../../../examples/tweens/",
+    href: "../../../examples/tweens/index.html",
   },
 ];
 
