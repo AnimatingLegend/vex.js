@@ -14,28 +14,84 @@
         height: 100vh;
         margin: 0;
       }
+      body.is-leaving {
+        background-color: #fff;
+      }
+      body.is-leaving canvas {
+        opacity: 0;
+      }
       canvas {
         background: #222;
         image-rendering: pixelated;
         border: 2px solid #444;
+        transition: opacity 400ms ease;
+      }
+      .back-button {
+        /** background & text color **/
+        background-color: #222;
+        color: #fff;
+        /** border logic **/
+        border: 2px solid #444;
+        border-radius: 12px;
+        border-style: solid;
+        /** button alignment & size **/
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 55%;
+        width: 110px;
+        height: 55px;
+        /** font logic **/
+        font-family: "Courier New", Courier, monospace;
+        font-size: 15px;
+        font-weight: bolder;
+        text-decoration: none;
+        /** animation **/
+        transition: 0.5s ease;
+      }
+      .back-button:hover {
+        background-color: #fff;
+        color: #444;
+        width: 120px;
+        height: 60px;
+        transition: 0.5s ease;
+        cursor: pointer;
       }
     </style>
   </head>
   <body>
     <canvas id="vex-canvas" width="640" height="480"></canvas>
+    <!-- Add button when returning back to demo hub. -->
+    <a class="back-button" href="../../source/debug/public/index.html">
+      Back to Hub</a
+    >
+    <!-- When the button is clicked, fade out all game elements, and return to demo hub.  -->
+    <script>
+      const backButton = document.querySelector(".back-button");
+      backButton.addEventListener("click", (event) => {
+        event.preventDefault();
+        document.body.classList.add("is-leaving");
+
+        window.setTimeout(() => {
+          window.location.assign(backButton.href);
+        }, 900);
+      });
+    </script>
+    <!-- Vex Module -->
     <script type="module">
       import VexGame from "../../source/core/VexGame.js";
       import PlayState from "./PlayState.js";
 
-      const canvas = document.getElementById("vex-canvas");
-      const vexGame = new VexGame({
+      var canvas = document.getElementById("vex-canvas");
+      var vex = new VexGame({
         width: 640,
         height: 480,
         canvas,
         initialState: new PlayState(),
       });
-      vexGame.start();
+      vex.start();
     </script>
+    <!-- Dynamically render favicons. -->
     <script
       type="module"
       src="../../source/debug/public/javascripts/icons.js"
