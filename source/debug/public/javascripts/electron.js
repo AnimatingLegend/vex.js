@@ -10,9 +10,9 @@ import { app, BrowserWindow } from "electron";
  */
 function createWindow() {
   const desktop = new BrowserWindow({
-    width: 800,
-    height: 600,
-    useContentSize: true, // Guarantees the canvas gets exact 800x600 inside borders.
+    width: 1280,
+    height: 720,
+    useContentSize: true, // Guarantees the canvas gets exact 1280x720 inside borders.
     autoHideMenuBar: true, // Hides the default File/Edit menu bar for a clean game look.
     backgroundColor: "#ffffff",
     webPreferences: {
