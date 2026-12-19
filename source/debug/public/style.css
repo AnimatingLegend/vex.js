@@ -9,6 +9,7 @@ body {
   color: "#222222";
   margin: 0;
   padding: 40px 60px;
+  animation: hub-fade-in 500ms ease-out both;
 }
 
 header h1,
@@ -55,4 +56,13 @@ h1 .vex-version {
   width: 18px;
   height: 18px;
   flex-shrink: 0;
+}
+
+@keyframes hub-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
