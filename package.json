@@ -17,6 +17,9 @@
   "author": "Aaron Augustin",
   "type": "module",
   "main": "index.js",
+  "engines": {
+    "node": ">=24.0.0"
+  },
   "exports": {
     ".": "./index.js"
   },
